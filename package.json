@@ -1,0 +1,35 @@
+{
+   "name": "sigwork",
+   "version": "0.1.0",
+   "description": "A 1.7kb (gzipped) VDOM-less signal-based reactive framework.",
+   "keywords": ["signals", "reactive", "framework", "frontend", "lightweight", "vdom-less"],
+   "author": "Murillo Brandão",
+   "license": "MIT",
+
+   "main": "dist/index.js",
+   "module": "dist/index.esm.js",
+   "types": "index.d.ts",
+   "exports": {
+      ".": {
+         "types": "./index.d.ts",
+         "browser": "./dist/index.esm.js",
+         "import": "./dist/index.mjs",
+         "require": "./dist/index.js"
+      }
+   },
+   "sideEffects": false,
+
+   "files": [
+      "dist",
+      "index.mjs",
+      "index.d.ts",
+      "README.md",
+      "LICENSE"
+   ],
+   "repository": {
+      "type": "git",
+      "url": "git+https://github.com/thatjustworks/sigwork.git"
+   },
+   "homepage": "https://framework.thatjust.works",
+   "bugs": "https://github.com/thatjustworks/sigwork/issues"
+}
